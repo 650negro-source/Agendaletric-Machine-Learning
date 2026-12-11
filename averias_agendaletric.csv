@@ -1,0 +1,81 @@
+descripcion,tipo_averia
+El vehículo no enciende y la batería está descargada,Batería
+Las luces del tablero se ven muy débiles al intentar arrancar,Batería
+La batería pierde carga durante la noche,Batería
+El carro necesita pasar corriente para poder encender,Batería
+La batería está inflada y presenta señales de deterioro,Batería
+El vehículo permanece sin energía después de varios días apagado,Batería
+Al girar la llave las luces del tablero se apagan por falta de energía,Batería
+La batería no mantiene la carga después de recargarla,Batería
+El automóvil presenta dificultad eléctrica por batería descargada,Batería
+Se descarga la batería aunque el vehículo no se utilice,Batería
+Los bornes de la batería tienen corrosión y el carro no recibe energía,Batería
+La batería tiene varios años y ya no retiene carga,Batería
+El vehículo no tiene energía y se sospecha de una batería dañada,Batería
+Al conectar una batería auxiliar el carro recupera la energía,Batería
+La batería presenta voltaje bajo al realizar la revisión,Batería
+El tablero pierde intensidad cuando se intenta encender el vehículo,Batería
+El carro queda sin energía después de dejar las luces encendidas,Batería
+La batería se descarga repetidamente y necesita recarga,Batería
+Se observa sulfatación en los terminales de la batería,Batería
+El vehículo no enciende porque la batería no tiene suficiente carga,Batería
+Al girar la llave se escucha un clic pero el motor no gira,Sistema de arranque
+El motor de arranque hace ruido y no logra encender el vehículo,Sistema de arranque
+El vehículo tiene batería pero el motor no gira al arrancar,Sistema de arranque
+El arranque funciona unas veces y otras veces no responde,Sistema de arranque
+Se escucha un sonido metálico al accionar el motor de arranque,Sistema de arranque
+El motor de arranque gira lentamente aunque la batería está cargada,Sistema de arranque
+El automático del arranque no acciona correctamente,Sistema de arranque
+Al intentar encender no se mueve el motor y se sospecha del arranque,Sistema de arranque
+El bendix del motor de arranque presenta fallas,Sistema de arranque
+El motor de arranque queda sonando después de encender el vehículo,Sistema de arranque
+El vehículo no responde al girar la llave y el arranque no actúa,Sistema de arranque
+El piñón del arranque no engrana correctamente con el volante,Sistema de arranque
+Se escucha un clic repetido al intentar poner en marcha el motor,Sistema de arranque
+El motor de arranque presenta desgaste y requiere revisión,Sistema de arranque
+El solenoide del arranque no activa el motor,Sistema de arranque
+El carro no arranca aunque las luces y accesorios tienen energía,Sistema de arranque
+El motor gira con dificultad por una falla en el sistema de arranque,Sistema de arranque
+El arranque hace un ruido extraño cuando se gira la llave,Sistema de arranque
+El sistema de arranque no transmite el movimiento al motor,Sistema de arranque
+El vehículo presenta una falla intermitente al accionar el arranque,Sistema de arranque
+La luz baja delantera izquierda no enciende,Iluminación
+Los faros delanteros parpadean mientras el vehículo está encendido,Iluminación
+Una luz direccional dejó de funcionar,Iluminación
+Las luces de freno no encienden al pisar el pedal,Iluminación
+La luz alta derecha no funciona,Iluminación
+Las luces traseras permanecen apagadas,Iluminación
+El bombillo de la placa no enciende,Iluminación
+Las luces del vehículo tienen poca intensidad,Iluminación
+La luz de reversa no enciende al seleccionar marcha atrás,Iluminación
+Una farola presenta fallas y se apaga de manera intermitente,Iluminación
+El sistema de direccionales funciona muy rápido,Iluminación
+La luz interior del vehículo no enciende al abrir la puerta,Iluminación
+El stop izquierdo no funciona,Iluminación
+Los faros delanteros no encienden aunque el vehículo tiene energía,Iluminación
+La iluminación del tablero no funciona,Iluminación
+El bombillo de la luz baja está quemado,Iluminación
+Las luces de parqueo no encienden,Iluminación
+La luz de freno central dejó de funcionar,Iluminación
+La direccional delantera derecha no prende,Iluminación
+Las luces exteriores presentan fallas de encendido,Iluminación
+El fusible del sistema eléctrico se quema repetidamente,Sistema eléctrico
+Un cable del vehículo presenta calentamiento y daño en el aislamiento,Sistema eléctrico
+Hay un cortocircuito en el cableado del automóvil,Sistema eléctrico
+El cierre centralizado dejó de funcionar,Sistema eléctrico
+Los vidrios eléctricos no responden a los interruptores,Sistema eléctrico
+El pito del vehículo no funciona,Sistema eléctrico
+El limpiaparabrisas eléctrico no se activa,Sistema eléctrico
+Se detecta un cable suelto en la instalación eléctrica,Sistema eléctrico
+Un fusible se encuentra fundido y afecta varios componentes,Sistema eléctrico
+El ventilador eléctrico no funciona por una falla en el circuito,Sistema eléctrico
+El tablero muestra fallas eléctricas intermitentes,Sistema eléctrico
+Hay conexiones flojas en el cableado del vehículo,Sistema eléctrico
+El sistema de alarma no responde al control,Sistema eléctrico
+El motor del elevalunas no recibe corriente,Sistema eléctrico
+Se presenta un corto al conectar un accesorio eléctrico,Sistema eléctrico
+El relé de un circuito eléctrico no activa el componente,Sistema eléctrico
+Un conector eléctrico está sulfatado y genera interrupciones,Sistema eléctrico
+El sistema eléctrico presenta consumo de corriente anormal,Sistema eléctrico
+El cableado de un sensor está deteriorado,Sistema eléctrico
+Varios accesorios eléctricos dejan de funcionar al mismo tiempo,Sistema eléctrico
